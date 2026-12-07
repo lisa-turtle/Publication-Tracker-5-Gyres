@@ -29,12 +29,12 @@
       "Washington Department of Fish and Wildlife",
       "eCoast (New Zealand)"
     ],
-    "citation_count": 5611,
+    "citation_count": 5656,
     "openalex_url": "https://openalex.org/W2130707940",
     "landing_page_url": "https://doi.org/10.1371/journal.pone.0111913",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113247+00:00"
+    "updated_at": "2026-12-07T17:41:03.979369+00:00"
   },
   {
     "id": "https://openalex.org/W3087333805",
@@ -85,12 +85,12 @@
       "University of Toronto",
       "Virginia Tech"
     ],
-    "citation_count": 3716,
+    "citation_count": 3747,
     "openalex_url": "https://openalex.org/W3087333805",
     "landing_page_url": "https://doi.org/10.1126/science.aba3656",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113276+00:00"
+    "updated_at": "2026-12-07T17:41:03.979403+00:00"
   },
   {
     "id": "https://openalex.org/W2150503350",
@@ -115,12 +115,12 @@
       "SUNY Fredonia",
       "University of California, Los Angeles"
     ],
-    "citation_count": 2172,
+    "citation_count": 2187,
     "openalex_url": "https://openalex.org/W2150503350",
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2013.10.007",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113068+00:00"
+    "updated_at": "2026-12-07T17:41:03.979153+00:00"
   },
   {
     "id": "https://openalex.org/W2176331526",
@@ -154,12 +154,12 @@
       "University of Hawaiʻi at Mānoa",
       "Wageningen Marine Research"
     ],
-    "citation_count": 1987,
+    "citation_count": 2004,
     "openalex_url": "https://openalex.org/W2176331526",
     "landing_page_url": "https://doi.org/10.1088/1748-9326/10/12/124006",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113299+00:00"
+    "updated_at": "2026-12-07T17:41:03.979425+00:00"
   },
   {
     "id": "https://openalex.org/W2103585709",
@@ -184,12 +184,12 @@
       "State University of New York",
       "University of California, Los Angeles"
     ],
-    "citation_count": 1700,
+    "citation_count": 1713,
     "openalex_url": "https://openalex.org/W2103585709",
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2014.06.001",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113314+00:00"
+    "updated_at": "2026-12-07T17:41:03.979442+00:00"
   },
   {
     "id": "https://openalex.org/W2007888807",
@@ -270,12 +270,12 @@
       "University of Siena",
       "Washington State University"
     ],
-    "citation_count": 804,
+    "citation_count": 812,
     "openalex_url": "https://openalex.org/W2007888807",
     "landing_page_url": "https://doi.org/10.1016/j.reprotox.2007.07.005",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113379+00:00"
+    "updated_at": "2026-12-07T17:41:03.979502+00:00"
   },
   {
     "id": "https://openalex.org/W2165785532",
@@ -302,12 +302,12 @@
       "University of Hawaii System",
       "University of Hawaiʻi at Mānoa"
     ],
-    "citation_count": 743,
+    "citation_count": 746,
     "openalex_url": "https://openalex.org/W2165785532",
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2012.12.021",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113397+00:00"
+    "updated_at": "2026-12-07T17:41:03.979520+00:00"
   },
   {
     "id": "https://openalex.org/W2080671154",
@@ -315,7 +315,7 @@
     "title": "An ecological assessment of bisphenol-A: Evidence from comparative biology",
     "year": 2007,
     "publication_date": "2007-05-19",
-    "type": "article",
+    "type": "review",
     "journal_or_source": "Reproductive Toxicology",
     "authors": [
       "D. Andrew Crain",
@@ -334,12 +334,12 @@
       "University of Connecticut",
       "University of Florida"
     ],
-    "citation_count": 644,
+    "citation_count": 650,
     "openalex_url": "https://openalex.org/W2080671154",
     "landing_page_url": "https://doi.org/10.1016/j.reprotox.2007.05.008",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113412+00:00"
+    "updated_at": "2026-12-07T17:41:03.979535+00:00"
   },
   {
     "id": "https://openalex.org/W4323531449",
@@ -371,12 +371,12 @@
       "Universidad Católica del Norte",
       "University of California, Riverside"
     ],
-    "citation_count": 523,
+    "citation_count": 524,
     "openalex_url": "https://openalex.org/W4323531449",
     "landing_page_url": "https://doi.org/10.1371/journal.pone.0281596",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113052+00:00"
+    "updated_at": "2026-12-07T17:41:03.979136+00:00"
   },
   {
     "id": "https://openalex.org/W2410776720",
@@ -398,12 +398,12 @@
       "SUNY Fredonia",
       "San Francisco Estuary Institute"
     ],
-    "citation_count": 519,
+    "citation_count": 523,
     "openalex_url": "https://openalex.org/W2410776720",
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2016.05.077",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113081+00:00"
+    "updated_at": "2026-12-07T17:41:03.979169+00:00"
   },
   {
     "id": "https://openalex.org/W3041758622",
@@ -436,12 +436,12 @@
       "San Francisco Estuary Institute",
       "University of Toronto"
     ],
-    "citation_count": 474,
+    "citation_count": 481,
     "openalex_url": "https://openalex.org/W3041758622",
     "landing_page_url": "https://doi.org/10.1177/0003702820945713",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113098+00:00"
+    "updated_at": "2026-12-07T17:41:03.979190+00:00"
   },
   {
     "id": "https://openalex.org/W1965858356",
@@ -498,12 +498,12 @@
       "University of Primorska",
       "University of Tasmania"
     ],
-    "citation_count": 398,
+    "citation_count": 400,
     "openalex_url": "https://openalex.org/W1965858356",
     "landing_page_url": "https://doi.org/10.3354/esr00623",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113455+00:00"
+    "updated_at": "2026-12-07T17:41:03.979584+00:00"
   },
   {
     "id": "https://openalex.org/W1967071586",
@@ -523,12 +523,12 @@
       "University of Bergen",
       "University of Hawaii at Hilo"
     ],
-    "citation_count": 397,
+    "citation_count": 399,
     "openalex_url": "https://openalex.org/W1967071586",
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2013.07.054",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113467+00:00"
+    "updated_at": "2026-12-07T17:41:03.979597+00:00"
   },
   {
     "id": "https://openalex.org/W2097196948",
@@ -552,12 +552,12 @@
       "University of California, Davis",
       "University of California, Los Angeles"
     ],
-    "citation_count": 308,
+    "citation_count": 309,
     "openalex_url": "https://openalex.org/W2097196948",
     "landing_page_url": "https://doi.org/10.1016/j.scitotenv.2014.01.058",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113481+00:00"
+    "updated_at": "2026-12-07T17:41:03.979613+00:00"
   },
   {
     "id": "https://openalex.org/W1973411112",
@@ -583,7 +583,7 @@
     "landing_page_url": "https://doi.org/10.1007/s00227-014-2432-8",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113490+00:00"
+    "updated_at": "2026-12-07T17:41:03.979625+00:00"
   },
   {
     "id": "https://openalex.org/W3112962566",
@@ -608,12 +608,12 @@
       "University of California, Davis",
       "University of Toronto"
     ],
-    "citation_count": 227,
+    "citation_count": 228,
     "openalex_url": "https://openalex.org/W3112962566",
     "landing_page_url": "https://doi.org/10.1016/j.jhazmat.2020.124770",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113115+00:00"
+    "updated_at": "2026-12-07T17:41:03.979208+00:00"
   },
   {
     "id": "https://openalex.org/W4395069336",
@@ -662,12 +662,12 @@
       "University of Exeter",
       "University of Tasmania"
     ],
-    "citation_count": 211,
+    "citation_count": 213,
     "openalex_url": "https://openalex.org/W4395069336",
     "landing_page_url": "https://doi.org/10.1126/sciadv.adj8275",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113009+00:00"
+    "updated_at": "2026-12-07T17:41:03.979094+00:00"
   },
   {
     "id": "https://openalex.org/W2895466810",
@@ -698,7 +698,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2018.09.031",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113505+00:00"
+    "updated_at": "2026-12-07T17:41:03.979642+00:00"
   },
   {
     "id": "https://openalex.org/W4404137804",
@@ -721,12 +721,12 @@
       "Technical University of Denmark",
       "University of Gothenburg"
     ],
-    "citation_count": 200,
+    "citation_count": 206,
     "openalex_url": "https://openalex.org/W4404137804",
     "landing_page_url": "https://doi.org/10.1016/j.oneear.2024.10.017",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113521+00:00"
+    "updated_at": "2026-12-07T17:41:03.979656+00:00"
   },
   {
     "id": "https://openalex.org/W2759784647",
@@ -759,12 +759,12 @@
       "The Ocean Cleanup",
       "Universidad Católica del Norte"
     ],
-    "citation_count": 163,
+    "citation_count": 164,
     "openalex_url": "https://openalex.org/W2759784647",
     "landing_page_url": "https://doi.org/10.1016/j.envpol.2017.09.058",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113153+00:00"
+    "updated_at": "2026-12-07T17:41:03.979265+00:00"
   },
   {
     "id": "https://openalex.org/W2428524794",
@@ -793,7 +793,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.jglr.2016.05.009",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113129+00:00"
+    "updated_at": "2026-12-07T17:41:03.979224+00:00"
   },
   {
     "id": "https://openalex.org/W2922699723",
@@ -819,12 +819,12 @@
       "Grid-Arendal",
       "Lund University"
     ],
-    "citation_count": 144,
+    "citation_count": 145,
     "openalex_url": "https://openalex.org/W2922699723",
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2019.03.036",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113170+00:00"
+    "updated_at": "2026-12-07T17:41:03.979284+00:00"
   },
   {
     "id": "https://openalex.org/W2551655336",
@@ -853,7 +853,7 @@
     "landing_page_url": "https://doi.org/10.1039/c6ay02716d",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113534+00:00"
+    "updated_at": "2026-12-07T17:41:03.979670+00:00"
   },
   {
     "id": "https://openalex.org/W3161799540",
@@ -890,7 +890,7 @@
     "landing_page_url": "https://doi.org/10.1021/acsestwater.0c00292",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113192+00:00"
+    "updated_at": "2026-12-07T17:41:03.979309+00:00"
   },
   {
     "id": "https://openalex.org/W4386209796",
@@ -928,12 +928,12 @@
       "University of Toronto",
       "Vrije Universiteit Amsterdam"
     ],
-    "citation_count": 65,
+    "citation_count": 67,
     "openalex_url": "https://openalex.org/W4386209796",
     "landing_page_url": "https://doi.org/10.1021/acs.est.3c01885",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113685+00:00"
+    "updated_at": "2026-12-07T17:41:03.979832+00:00"
   },
   {
     "id": "https://openalex.org/W4388524409",
@@ -976,12 +976,12 @@
       "University of Plymouth",
       "Özyeğin University"
     ],
-    "citation_count": 64,
+    "citation_count": 65,
     "openalex_url": "https://openalex.org/W4388524409",
     "landing_page_url": "https://doi.org/10.1016/j.oneear.2023.10.022",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113710+00:00"
+    "updated_at": "2026-12-07T17:41:03.979856+00:00"
   },
   {
     "id": "https://openalex.org/W3016054654",
@@ -989,7 +989,7 @@
     "title": "Mitigation strategies to reverse the rising trend of plastics in Polar Regions",
     "year": 2020,
     "publication_date": "2020-04-08",
-    "type": "article",
+    "type": "review",
     "journal_or_source": "Environment International",
     "authors": [
       "Marcus Eriksen",
@@ -1008,7 +1008,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.envint.2020.105704",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113204+00:00"
+    "updated_at": "2026-12-07T17:41:03.979321+00:00"
   },
   {
     "id": "https://openalex.org/W3093916560",
@@ -1034,7 +1034,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.jaridenv.2020.104374",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113546+00:00"
+    "updated_at": "2026-12-07T17:41:03.979682+00:00"
   },
   {
     "id": "https://openalex.org/W3092668871",
@@ -1066,12 +1066,12 @@
       "Universidad de La Serena",
       "Universidad de Talca"
     ],
-    "citation_count": 49,
+    "citation_count": 50,
     "openalex_url": "https://openalex.org/W3092668871",
     "landing_page_url": "https://doi.org/10.1002/aqc.3453",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113664+00:00"
+    "updated_at": "2026-12-07T17:41:03.979809+00:00"
   },
   {
     "id": "http://www.jstor.org/stable/43294166",
@@ -1091,7 +1091,7 @@
     "landing_page_url": "http://www.jstor.org/stable/43294166",
     "is_open_access": null,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.265026+00:00"
+    "updated_at": "2026-12-07T17:41:04.124983+00:00"
   },
   {
     "id": "https://openalex.org/W4388758906",
@@ -1120,7 +1120,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.oneear.2023.10.017",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113560+00:00"
+    "updated_at": "2026-12-07T17:41:03.979697+00:00"
   },
   {
     "id": "https://openalex.org/W4383224299",
@@ -1149,7 +1149,7 @@
     "landing_page_url": "https://doi.org/10.3389/fbuil.2023.1206474",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113023+00:00"
+    "updated_at": "2026-12-07T17:41:03.979109+00:00"
   },
   {
     "id": "https://openalex.org/W3195367486",
@@ -1201,7 +1201,6 @@
       "FitzPatrick Institute of African Ornithology",
       "Institut National des Sciences Appliquées Rouen Normandie",
       "National Institute of Oceanography",
-      "National University of Singapore",
       "Normandie Université",
       "Polymères, Biopolymères, Surfaces",
       "Raritan Valley Community College",
@@ -1224,7 +1223,7 @@
     "landing_page_url": "https://doi.org/10.5985/emcr.20210002",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113644+00:00"
+    "updated_at": "2026-12-07T17:41:03.979781+00:00"
   },
   {
     "id": "http://www.jstor.org/stable/43294161",
@@ -1243,7 +1242,7 @@
     "landing_page_url": "http://www.jstor.org/stable/43294161",
     "is_open_access": null,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.265048+00:00"
+    "updated_at": "2026-12-07T17:41:04.125010+00:00"
   },
   {
     "id": "https://openalex.org/W3110837237",
@@ -1270,7 +1269,7 @@
     "landing_page_url": "https://doi.org/10.1021/acs.est.0c05746",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113217+00:00"
+    "updated_at": "2026-12-07T17:41:03.979334+00:00"
   },
   {
     "id": "https://openalex.org/W4382602825",
@@ -1290,7 +1289,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2023.115198",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113032+00:00"
+    "updated_at": "2026-12-07T17:41:03.979117+00:00"
   },
   {
     "id": "https://openalex.org/W3124624966",
@@ -1317,7 +1316,7 @@
     "landing_page_url": "https://doi.org/10.1002/aqc.3479",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113573+00:00"
+    "updated_at": "2026-12-07T17:41:03.979711+00:00"
   },
   {
     "id": "https://openalex.org/W4200173985",
@@ -1343,7 +1342,7 @@
     "landing_page_url": "https://doi.org/10.1088/1755-1315/925/1/012043",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113229+00:00"
+    "updated_at": "2026-12-07T17:41:03.979349+00:00"
   },
   {
     "id": "https://openalex.org/W4412720576",
@@ -1369,7 +1368,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2025.118508",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.112961+00:00"
+    "updated_at": "2026-12-07T17:41:03.979042+00:00"
   },
   {
     "id": "https://openalex.org/W4312263970",
@@ -1397,7 +1396,7 @@
     "landing_page_url": "https://doi.org/10.2139/ssrn.4254033",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113600+00:00"
+    "updated_at": "2026-12-07T17:41:03.979738+00:00"
   },
   {
     "id": "https://openalex.org/W4409393883",
@@ -1424,7 +1423,7 @@
     "landing_page_url": "https://doi.org/10.1093/etojnl/vgaf093",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.112974+00:00"
+    "updated_at": "2026-12-07T17:41:03.979057+00:00"
   },
   {
     "id": "https://openalex.org/W4410602509",
@@ -1436,7 +1435,7 @@
     "journal_or_source": "Marine Pollution Bulletin",
     "authors": [
       "Victoria M Fulfer",
-      "L. Nguyen-Ngoc",
+      "Lam Nguyen-Ngoc",
       "John Patrick Walsh"
     ],
     "affiliations": [
@@ -1449,7 +1448,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.marpolbul.2025.118156",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113730+00:00"
+    "updated_at": "2026-12-07T17:41:03.979877+00:00"
   },
   {
     "id": "https://openalex.org/W3184087096",
@@ -1476,7 +1475,7 @@
     "landing_page_url": "https://doi.org/10.5958/2277-8934.2021.00008.4",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113587+00:00"
+    "updated_at": "2026-12-07T17:41:03.979725+00:00"
   },
   {
     "id": "https://openalex.org/W4417102096",
@@ -1510,7 +1509,7 @@
     "landing_page_url": "https://doi.org/10.1021/acs.estlett.5c00790",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.112915+00:00"
+    "updated_at": "2026-12-07T17:41:03.978999+00:00"
   },
   {
     "id": "https://openalex.org/W4417535166",
@@ -1534,7 +1533,7 @@
     "landing_page_url": "https://doi.org/10.1007/s11356-025-37295-2",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113720+00:00"
+    "updated_at": "2026-12-07T17:41:03.979866+00:00"
   },
   {
     "id": "https://openalex.org/W4413137941",
@@ -1566,7 +1565,7 @@
     "landing_page_url": "https://doi.org/10.1016/j.wasman.2025.115063",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.113747+00:00"
+    "updated_at": "2026-12-07T17:41:03.979897+00:00"
   },
   {
     "id": "https://openalex.org/W4415614905",
@@ -1595,7 +1594,7 @@
     "landing_page_url": "https://doi.org/10.1093/etojnl/vgaf260",
     "is_open_access": false,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.112931+00:00"
+    "updated_at": "2026-12-07T17:41:03.979015+00:00"
   },
   {
     "id": "https://openalex.org/W4415638434",
@@ -1621,7 +1620,7 @@
     "landing_page_url": "https://doi.org/10.1088/2515-7620/ae188d",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.112948+00:00"
+    "updated_at": "2026-12-07T17:41:03.979029+00:00"
   },
   {
     "id": "https://openalex.org/W7125862476",
@@ -1646,6 +1645,6 @@
     "landing_page_url": "https://doi.org/10.1093/etojnl/vgaf299",
     "is_open_access": true,
     "manual_seed": true,
-    "updated_at": "2026-11-30T17:33:36.112875+00:00"
+    "updated_at": "2026-12-07T17:41:03.978953+00:00"
   }
 ]
